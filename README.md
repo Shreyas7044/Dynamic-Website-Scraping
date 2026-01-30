@@ -54,7 +54,7 @@ The WebDriver is closed to free system resources.
 ---
 
 ## 📸 Screenshot
-![Application Screenshot]()
+![Application Screenshot](Dynamic-Website-Scraping/screenshot.png)
 
 ---
 
